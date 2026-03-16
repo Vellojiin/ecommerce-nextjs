@@ -20,7 +20,7 @@ export function Header() {
         </Link>
 
         {/* El carrito */}
-        <div className="relative flex Items-center cursor-pointer bg-gray-100 hover:bg-gray-200 p-2 px-4 rounded-full transition-colors">
+        <Link href="/cart" className="relative flex Items-center cursor-pointer bg-gray-100 hover:bg-gray-200 p-2 px-4 rounded-full transition-colors">
           <span className="font-semibold text-gray-800">🛒 Carrito</span>
           
           {totalItems > 0 && (
@@ -28,7 +28,7 @@ export function Header() {
               {totalItems}
             </div>
           )}
-        </div>
+        </Link>
 
       </div>
     </header>

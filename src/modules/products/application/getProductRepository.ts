@@ -12,16 +12,4 @@ export class GetProductsUseCase {
     return products;
   }
 
-  /*Ejemplo para implementar otra logica
-  
-  async execute(): Promise<Product[]>{
-  1. Primero traemos todos los datos
-    const products = await this.productRepository.getAll(); 
-2. Hacemos la logica que queramos, en este caso filtrar sin stock
-  const noStock = products.filter(products => products.Stock = 0)
-  }
-3. retornamos los datos
-  return noStock
-  */
-
 } //Fin Class getProductRepository
